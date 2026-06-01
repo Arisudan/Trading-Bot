@@ -1,0 +1,175 @@
+2025-06-10 14:22:03  INFO      [trading_bot.cli]     CLI invoked | args={'api_key': None, 'api_secret': None, 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'tif': 'GTC', 'output_json': False, 'dry_run': False, 'log_level': 'DEBUG'}
+2025-06-10 14:22:03  INFO      [trading_bot.cli]     Validation passed | validated={'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': Decimal('0.001'), 'price': None, 'stop_price': None}
+2025-06-10 14:22:03  DEBUG     [trading_bot.client]  BinanceFuturesClient initialised | base_url=https://testnet.binancefuture.com
+2025-06-10 14:22:03  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.001
+2025-06-10 14:22:03  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2025-06-10 14:22:03  DEBUG     [trading_bot.client]  POST https://testnet.binancefuture.com/fapi/v1/order | body={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1749558123447, 'signature': '***'}
+2025-06-10 14:22:04  DEBUG     [trading_bot.client]  Response HTTP 200 | body={"orderId":4159968628,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-Testnet-abc123","price":"0","avgPrice":"67432.10","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"67.43210","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1749558124101}
+2025-06-10 14:22:04  INFO      [trading_bot.orders]  Order placed  | orderId=4159968628 status=FILLED executedQty=0.001 avgPrice=67432.10
+2025-06-10 14:22:04  INFO      [trading_bot.cli]     Market BUY order completed successfully.
+
+2025-06-10 14:25:17  INFO      [trading_bot.cli]     CLI invoked | args={'api_key': None, 'api_secret': None, 'symbol': 'ETHUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': '0.1', 'price': '3500', 'stop_price': None, 'tif': 'GTC', 'output_json': False, 'dry_run': False, 'log_level': 'DEBUG'}
+2025-06-10 14:25:17  INFO      [trading_bot.cli]     Validation passed | validated={'symbol': 'ETHUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': Decimal('0.1'), 'price': Decimal('3500'), 'stop_price': None}
+2025-06-10 14:25:17  DEBUG     [trading_bot.client]  BinanceFuturesClient initialised | base_url=https://testnet.binancefuture.com
+2025-06-10 14:25:17  INFO      [trading_bot.orders]  Placing order | symbol=ETHUSDT side=SELL type=LIMIT qty=0.1 price=3500
+2025-06-10 14:25:17  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.1', 'price': '3500', 'timeInForce': 'GTC'}
+2025-06-10 14:25:17  DEBUG     [trading_bot.client]  POST https://testnet.binancefuture.com/fapi/v1/order | body={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.1', 'price': '3500', 'timeInForce': 'GTC', 'timestamp': 1749558317882, 'signature': '***'}
+2025-06-10 14:25:18  DEBUG     [trading_bot.client]  Response HTTP 200 | body={"orderId":2847193056,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"x-Testnet-def456","price":"3500","avgPrice":"0","origQty":"0.1","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1749558318003}
+2025-06-10 14:25:18  INFO      [trading_bot.orders]  Order placed  | orderId=2847193056 status=NEW executedQty=0 avgPrice=0
+2025-06-10 14:25:18  INFO      [trading_bot.cli]     Limit SELL order placed and open on order book.
+2026-06-01 06:15:15  INFO      [trading_bot.cli]  CLI invoked | args={'api_key': None, 'api_secret': None, 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'tif': 'GTC', 'output_json': False, 'dry_run': True, 'log_level': 'DEBUG'}
+2026-06-01 06:15:15  ERROR     [trading_bot.cli]  Missing API credentials.
+2026-06-01 06:15:38  INFO      [trading_bot.cli]  CLI invoked | args={'api_key': None, 'api_secret': None, 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'tif': 'GTC', 'output_json': False, 'dry_run': True, 'log_level': 'DEBUG'}
+2026-06-01 06:15:38  INFO      [trading_bot.cli]  Validation passed | validated={'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': Decimal('0.001'), 'price': None, 'stop_price': None}
+2026-06-01 06:15:38  INFO      [trading_bot.cli]  Dry run; exiting without placing order.
+2026-06-01 06:15:38  INFO      [trading_bot.cli]  CLI invoked | args={'api_key': None, 'api_secret': None, 'symbol': 'ETHUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': '0.1', 'price': '3500', 'stop_price': None, 'tif': 'GTC', 'output_json': False, 'dry_run': True, 'log_level': 'DEBUG'}
+2026-06-01 06:15:38  INFO      [trading_bot.cli]  Validation passed | validated={'symbol': 'ETHUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': Decimal('0.1'), 'price': Decimal('3500'), 'stop_price': None}
+2026-06-01 06:15:38  INFO      [trading_bot.cli]  Dry run; exiting without placing order.
+2026-06-01 06:15:38  INFO      [trading_bot.cli]  CLI invoked | args={'api_key': None, 'api_secret': None, 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'STOP_MARKET', 'quantity': '0.001', 'price': None, 'stop_price': '65000', 'tif': 'GTC', 'output_json': False, 'dry_run': True, 'log_level': 'DEBUG'}
+2026-06-01 06:15:38  INFO      [trading_bot.cli]  Validation passed | validated={'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'STOP_MARKET', 'quantity': Decimal('0.001'), 'price': None, 'stop_price': Decimal('65000')}
+2026-06-01 06:15:38  INFO      [trading_bot.cli]  Dry run; exiting without placing order.
+2026-06-01 06:15:39  INFO      [trading_bot.cli]  CLI invoked | args={'api_key': None, 'api_secret': None, 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'LIMIT', 'quantity': '0.001', 'price': None, 'stop_price': None, 'tif': 'GTC', 'output_json': False, 'dry_run': True, 'log_level': 'DEBUG'}
+2026-06-01 06:15:39  ERROR     [trading_bot.cli]  Validation failed | A price is required for LIMIT orders.
+2026-06-01 12:07:11  INFO      [trading_bot.cli]  CLI invoked | args={'api_key': None, 'api_secret': None, 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'tif': 'GTC', 'output_json': False, 'dry_run': True, 'log_level': 'DEBUG'}
+2026-06-01 12:07:11  INFO      [trading_bot.cli]  Validation passed | validated={'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': Decimal('0.001'), 'price': None, 'stop_price': None}
+2026-06-01 12:07:11  INFO      [trading_bot.cli]  Dry run; exiting without placing order.
+2026-06-01 12:08:28  INFO      [trading_bot.orders]  Placing order | symbol=ETHUSDT side=SELL type=LIMIT qty=0.1 price=3500
+2026-06-01 12:08:28  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.1', 'price': '3500', 'timeInForce': 'GTC'}
+2026-06-01 12:08:28  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 456, 'symbol': 'ETHUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'origQty': '0.1', 'executedQty': '0', 'avgPrice': '0', 'price': '3500', 'timeInForce': 'GTC'}
+2026-06-01 12:08:28  INFO      [trading_bot.orders]  Order placed  | orderId=456 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:08:28  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.001
+2026-06-01 12:08:28  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-06-01 12:08:28  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 123, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '0'}
+2026-06-01 12:08:28  INFO      [trading_bot.orders]  Order placed  | orderId=123 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:08:28  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=STOP_MARKET qty=0.001 stopPrice=65000
+2026-06-01 12:08:28  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.001', 'stopPrice': '65000'}
+2026-06-01 12:08:28  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 789, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'STOP_MARKET', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '65000'}
+2026-06-01 12:08:28  INFO      [trading_bot.orders]  Order placed  | orderId=789 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:25:22  DEBUG     [trading_bot.client]  Response HTTP 400 | body={"code":-1121,"msg":"Invalid symbol."}
+2026-06-01 12:25:22  DEBUG     [trading_bot.client]  Response HTTP 500 | body=Server exploded
+2026-06-01 12:25:22  DEBUG     [trading_bot.client]  Response HTTP 200 | body=OK but not JSON
+2026-06-01 12:25:22  INFO      [trading_bot.orders]  Placing order | symbol=ETHUSDT side=SELL type=LIMIT qty=0.1 price=3500
+2026-06-01 12:25:22  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.1', 'price': '3500', 'timeInForce': 'GTC'}
+2026-06-01 12:25:22  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 456, 'symbol': 'ETHUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'origQty': '0.1', 'executedQty': '0', 'avgPrice': '0', 'price': '3500', 'timeInForce': 'GTC'}
+2026-06-01 12:25:22  INFO      [trading_bot.orders]  Order placed  | orderId=456 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:25:22  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.001
+2026-06-01 12:25:22  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-06-01 12:25:22  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 123, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '0'}
+2026-06-01 12:25:22  INFO      [trading_bot.orders]  Order placed  | orderId=123 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:25:22  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=STOP_MARKET qty=0.001 stopPrice=65000
+2026-06-01 12:25:22  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.001', 'stopPrice': '65000'}
+2026-06-01 12:25:22  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 789, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'STOP_MARKET', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '65000'}
+2026-06-01 12:25:22  INFO      [trading_bot.orders]  Order placed  | orderId=789 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:26:12  INFO      [trading_bot.cli]  CLI invoked | args={'api_key': None, 'api_secret': None, 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'tif': 'GTC', 'output_json': False, 'dry_run': True, 'log_level': 'DEBUG'}
+2026-06-01 12:26:12  INFO      [trading_bot.cli]  Validation passed | validated={'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': Decimal('0.001'), 'price': None, 'stop_price': None}
+2026-06-01 12:26:12  INFO      [trading_bot.cli]  Dry run; exiting without placing order.
+2026-06-01 12:27:05  DEBUG     [trading_bot.client]  Response HTTP 400 | body={"code":-1121,"msg":"Invalid symbol."}
+2026-06-01 12:27:05  DEBUG     [trading_bot.client]  Response HTTP 500 | body=Server exploded
+2026-06-01 12:27:05  DEBUG     [trading_bot.client]  Response HTTP 200 | body=OK but not JSON
+2026-06-01 12:27:05  INFO      [trading_bot.orders]  Placing order | symbol=ETHUSDT side=SELL type=LIMIT qty=0.1 price=3500
+2026-06-01 12:27:05  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.1', 'price': '3500', 'timeInForce': 'GTC'}
+2026-06-01 12:27:05  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 456, 'symbol': 'ETHUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'origQty': '0.1', 'executedQty': '0', 'avgPrice': '0', 'price': '3500', 'timeInForce': 'GTC'}
+2026-06-01 12:27:05  INFO      [trading_bot.orders]  Order placed  | orderId=456 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:27:05  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.001
+2026-06-01 12:27:05  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-06-01 12:27:05  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 123, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '0'}
+2026-06-01 12:27:05  INFO      [trading_bot.orders]  Order placed  | orderId=123 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:27:05  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=STOP_MARKET qty=0.001 stopPrice=65000
+2026-06-01 12:27:05  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.001', 'stopPrice': '65000'}
+2026-06-01 12:27:05  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 789, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'STOP_MARKET', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '65000'}
+2026-06-01 12:27:05  INFO      [trading_bot.orders]  Order placed  | orderId=789 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:30:42  DEBUG     [trading_bot.client]  Response HTTP 400 | body={"code":-1121,"msg":"Invalid symbol."}
+2026-06-01 12:30:42  DEBUG     [trading_bot.client]  Response HTTP 500 | body=Server exploded
+2026-06-01 12:30:42  DEBUG     [trading_bot.client]  Response HTTP 200 | body=OK but not JSON
+2026-06-01 12:30:42  INFO      [trading_bot.orders]  Placing order | symbol=ETHUSDT side=SELL type=LIMIT qty=0.1 price=3500
+2026-06-01 12:30:42  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.1', 'price': '3500', 'timeInForce': 'GTC'}
+2026-06-01 12:30:42  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 456, 'symbol': 'ETHUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'origQty': '0.1', 'executedQty': '0', 'avgPrice': '0', 'price': '3500', 'timeInForce': 'GTC'}
+2026-06-01 12:30:42  INFO      [trading_bot.orders]  Order placed  | orderId=456 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:30:42  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.001
+2026-06-01 12:30:42  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-06-01 12:30:42  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 123, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '0'}
+2026-06-01 12:30:42  INFO      [trading_bot.orders]  Order placed  | orderId=123 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:30:42  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=STOP_MARKET qty=0.001 stopPrice=65000
+2026-06-01 12:30:42  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.001', 'stopPrice': '65000'}
+2026-06-01 12:30:42  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 789, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'STOP_MARKET', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '65000'}
+2026-06-01 12:30:42  INFO      [trading_bot.orders]  Order placed  | orderId=789 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:30:42  INFO      [trading_bot.cli]  CLI invoked | args={'api_key': None, 'api_secret': None, 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'tif': 'GTC', 'output_json': False, 'dry_run': True, 'log_level': 'DEBUG'}
+2026-06-01 12:30:42  INFO      [trading_bot.cli]  Validation passed | validated={'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': Decimal('0.001'), 'price': None, 'stop_price': None}
+2026-06-01 12:30:42  INFO      [trading_bot.cli]  Dry run; exiting without placing order.
+2026-06-01 12:35:16  INFO      [trading_bot.cli]  CLI invoked | args={'api_key': None, 'api_secret': None, 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'tif': 'GTC', 'output_json': False, 'dry_run': True, 'log_level': 'DEBUG'}
+2026-06-01 12:35:16  INFO      [trading_bot.cli]  Validation passed | validated={'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': Decimal('0.001'), 'price': None, 'stop_price': None}
+2026-06-01 12:35:16  INFO      [trading_bot.cli]  Dry run; exiting without placing order.
+2026-06-01 12:35:16  INFO      [trading_bot.cli]  CLI invoked | args={'api_key': None, 'api_secret': None, 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'tif': 'GTC', 'output_json': False, 'dry_run': False, 'log_level': 'DEBUG'}
+2026-06-01 12:35:16  INFO      [trading_bot.cli]  Validation passed | validated={'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': Decimal('0.001'), 'price': None, 'stop_price': None}
+2026-06-01 12:35:16  ERROR     [trading_bot.cli]  Missing API credentials.
+2026-06-01 12:35:16  DEBUG     [trading_bot.client]  Response HTTP 400 | body={"code":-1121,"msg":"Invalid symbol."}
+2026-06-01 12:35:16  DEBUG     [trading_bot.client]  Response HTTP 500 | body=Server exploded
+2026-06-01 12:35:17  DEBUG     [trading_bot.client]  Response HTTP 200 | body=OK but not JSON
+2026-06-01 12:35:17  INFO      [trading_bot.orders]  Placing order | symbol=ETHUSDT side=SELL type=LIMIT qty=0.1 price=3500
+2026-06-01 12:35:17  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.1', 'price': '3500', 'timeInForce': 'GTC'}
+2026-06-01 12:35:17  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 456, 'symbol': 'ETHUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'origQty': '0.1', 'executedQty': '0', 'avgPrice': '0', 'price': '3500', 'timeInForce': 'GTC'}
+2026-06-01 12:35:17  INFO      [trading_bot.orders]  Order placed  | orderId=456 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:35:17  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.001
+2026-06-01 12:35:17  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-06-01 12:35:17  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 123, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '0'}
+2026-06-01 12:35:17  INFO      [trading_bot.orders]  Order placed  | orderId=123 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:35:17  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=STOP_MARKET qty=0.001 stopPrice=65000
+2026-06-01 12:35:17  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.001', 'stopPrice': '65000'}
+2026-06-01 12:35:17  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 789, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'STOP_MARKET', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '65000'}
+2026-06-01 12:35:17  INFO      [trading_bot.orders]  Order placed  | orderId=789 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:40:20  INFO      [trading_bot.cli]  CLI invoked | args={'api_key': None, 'api_secret': None, 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'tif': 'GTC', 'output_json': False, 'dry_run': True, 'log_level': 'DEBUG'}
+2026-06-01 12:40:20  INFO      [trading_bot.cli]  Validation passed | validated={'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': Decimal('0.001'), 'price': None, 'stop_price': None}
+2026-06-01 12:40:20  INFO      [trading_bot.cli]  Dry run; exiting without placing order.
+2026-06-01 12:40:20  INFO      [trading_bot.cli]  CLI invoked | args={'api_key': None, 'api_secret': None, 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'tif': 'GTC', 'output_json': False, 'dry_run': False, 'log_level': 'DEBUG'}
+2026-06-01 12:40:20  INFO      [trading_bot.cli]  Validation passed | validated={'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': Decimal('0.001'), 'price': None, 'stop_price': None}
+2026-06-01 12:40:20  ERROR     [trading_bot.cli]  Missing API credentials.
+2026-06-01 12:40:20  DEBUG     [trading_bot.client]  Response HTTP 400 | body={"code":-1121,"msg":"Invalid symbol."}
+2026-06-01 12:40:20  DEBUG     [trading_bot.client]  Response HTTP 500 | body=Server exploded
+2026-06-01 12:40:20  DEBUG     [trading_bot.client]  Response HTTP 200 | body=OK but not JSON
+2026-06-01 12:40:20  INFO      [trading_bot.orders]  Placing order | symbol=ETHUSDT side=SELL type=LIMIT qty=0.1 price=3500
+2026-06-01 12:40:20  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.1', 'price': '3500', 'timeInForce': 'GTC'}
+2026-06-01 12:40:20  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 456, 'symbol': 'ETHUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'origQty': '0.1', 'executedQty': '0', 'avgPrice': '0', 'price': '3500', 'timeInForce': 'GTC'}
+2026-06-01 12:40:20  INFO      [trading_bot.orders]  Order placed  | orderId=456 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:40:20  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.001
+2026-06-01 12:40:20  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-06-01 12:40:20  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 123, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '0'}
+2026-06-01 12:40:20  INFO      [trading_bot.orders]  Order placed  | orderId=123 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:40:20  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=STOP_MARKET qty=0.001 stopPrice=65000
+2026-06-01 12:40:20  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.001', 'stopPrice': '65000'}
+2026-06-01 12:40:20  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 789, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'STOP_MARKET', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '65000'}
+2026-06-01 12:40:20  INFO      [trading_bot.orders]  Order placed  | orderId=789 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:40:20  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.0013
+2026-06-01 12:40:20  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-06-01 12:40:20  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 101, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '0'}
+2026-06-01 12:40:20  INFO      [trading_bot.orders]  Order placed  | orderId=101 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:53:07  INFO      [trading_bot.cli]  CLI invoked | args={'api_key': None, 'api_secret': None, 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'tif': 'GTC', 'output_json': False, 'dry_run': True, 'log_level': 'DEBUG'}
+2026-06-01 12:53:07  INFO      [trading_bot.cli]  Validation passed | validated={'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': Decimal('0.001'), 'price': None, 'stop_price': None}
+2026-06-01 12:53:07  INFO      [trading_bot.cli]  Dry run; exiting without placing order.
+2026-06-01 12:53:07  INFO      [trading_bot.cli]  CLI invoked | args={'api_key': None, 'api_secret': None, 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None, 'tif': 'GTC', 'output_json': False, 'dry_run': False, 'log_level': 'DEBUG'}
+2026-06-01 12:53:07  INFO      [trading_bot.cli]  Validation passed | validated={'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': Decimal('0.001'), 'price': None, 'stop_price': None}
+2026-06-01 12:53:07  ERROR     [trading_bot.cli]  Missing API credentials.
+2026-06-01 12:53:07  DEBUG     [trading_bot.client]  Response HTTP 400 | body={"code":-1121,"msg":"Invalid symbol."}
+2026-06-01 12:53:07  DEBUG     [trading_bot.client]  Response HTTP 500 | body=Server exploded
+2026-06-01 12:53:07  DEBUG     [trading_bot.client]  Response HTTP 200 | body=OK but not JSON
+2026-06-01 12:53:07  INFO      [trading_bot.orders]  Placing order | symbol=ETHUSDT side=SELL type=LIMIT qty=0.1 price=3500
+2026-06-01 12:53:07  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.1', 'price': '3500', 'timeInForce': 'GTC'}
+2026-06-01 12:53:07  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 456, 'symbol': 'ETHUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'origQty': '0.1', 'executedQty': '0', 'avgPrice': '0', 'price': '3500', 'timeInForce': 'GTC'}
+2026-06-01 12:53:07  INFO      [trading_bot.orders]  Order placed  | orderId=456 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:53:07  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.001
+2026-06-01 12:53:07  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-06-01 12:53:07  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 123, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '0'}
+2026-06-01 12:53:07  INFO      [trading_bot.orders]  Order placed  | orderId=123 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:53:07  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=STOP_MARKET qty=0.001 stopPrice=65000
+2026-06-01 12:53:07  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.001', 'stopPrice': '65000'}
+2026-06-01 12:53:07  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 789, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'STOP_MARKET', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '65000'}
+2026-06-01 12:53:07  INFO      [trading_bot.orders]  Order placed  | orderId=789 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:53:07  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.0013
+2026-06-01 12:53:07  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-06-01 12:53:07  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 101, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '0'}
+2026-06-01 12:53:07  INFO      [trading_bot.orders]  Order placed  | orderId=101 status=NEW executedQty=0 avgPrice=0
+2026-06-01 12:53:07  INFO      [trading_bot.orders]  Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.1234
+2026-06-01 12:53:07  DEBUG     [trading_bot.orders]  Order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.123'}
+2026-06-01 12:53:07  WARNING   [trading_bot.orders]  Precision error detected; retrying with reduced precision | message=Precision is over the maximum defined for this asset.
+2026-06-01 12:53:07  DEBUG     [trading_bot.orders]  Retrying order request params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.12'}
+2026-06-01 12:53:07  DEBUG     [trading_bot.orders]  Order raw response: {'orderId': 202, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.12', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '0'}
+2026-06-01 12:53:07  INFO      [trading_bot.orders]  Order placed  | orderId=202 status=NEW executedQty=0 avgPrice=0
